@@ -5,67 +5,64 @@
 }
 
 img {
-    max-width: 95%;
+    width: 95%;
 }
 
 .wrapper {
     max-width: 1300px;
     margin: 0 auto;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
     padding: 0 16px;
 }
 
-/* header */
 header {
-    position: fixed;
     width: 100%;
-    background-color: #fff;
-    z-index: 10;
+    position: fixed;
+    z-index: 100;
+    background-color: white;
 }
 
 header h2 {
     padding: 15px;
     font-size: 30px;
-    font-weight: 500;
+    padding-left: 20px;
+    font-weight: 400;
 }
 
 header nav {
     width: 100%;
     background-color: black;
-    padding-bottom: 10px;
-    padding-left: 20px;
-}
-
-header nav ul {
-    list-style: none;
+    padding: 0 0 10px 20px;
 }
 
 header nav ul li {
-    display: inline-block;
-    margin-top: 10px;
-    margin-right: 40px;
+    list-style: none;
 }
 
-header nav ul li a {
+header ul li {
+    display: inline-block;
+    margin: 10px 40px 0 0;
+}
+
+header ul li a {
     text-decoration: none;
     color: white;
+    font-size: 20px;
 }
 
-
-/* article */
+/* new article */
 .new-article {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     padding-top: 150px;
     margin-bottom: 70px;
     text-align: center;
 }
 
-.new-article article{
-    width: 32%;
-}
-
-article p {
+.new-article p {
     font-weight: 700;
     margin-top: 10px;
 }
@@ -86,7 +83,7 @@ article a::after {
     margin: 0 auto;
 }
 
-/* main section */
+/* main aside section */
 .container {
     display: flex;
     justify-content: space-between;
@@ -100,14 +97,14 @@ main article {
     margin-bottom: 50px;
 }
 
-main .blog-title {
+main h1 {
     font-size: 30px;
 }
 
 main ul {
-    list-style:none;
+    list-style: none;
     display: flex;
-    padding: 10px 0 10px 0;
+    padding: 10px 0 10px 0; 
 }
 
 main ul li {
@@ -123,9 +120,12 @@ main .article-intro {
     padding: 10px 85px 30px 40px;
 }
 
-/* aside section */
+main .article-intro p {
+    font-weight: bold;
+}
+
 aside {
-    flex: 0.33;
+    flex: 0.3;
 }
 
 aside .author {
@@ -133,25 +133,29 @@ aside .author {
     margin-bottom: 50px;
 }
 
-.author h4 {
+aside .author h4 {
     margin: 20px;
 }
 
-.author p {
+aside p {
     max-width: 300px;
     margin: 0 auto;
     text-align: left;
 }
 
-aside .ranking h4{
+.author img {
+    width: 40%;
+}
+
+.ranking h4 {
     text-align: center;
     margin-bottom: 20px;
 }
 
 .ranking-article a {
-    text-align: center;
+    /* text-align: center; */
     text-decoration: none;
-    color:black;
+    color: black;
 }
 
 .ranking-article a img {
@@ -159,18 +163,16 @@ aside .ranking h4{
 }
 
 .ranking-article p {
-    padding-right: 10px;
-    margin-bottom: 10px;
+    text-align: center;
 }
 
-/* archive */
 .archive {
     margin-top: 40px;
 }
 
 .archive h4 {
-    margin-bottom: 30px;
     text-align: center;
+    margin-bottom: 30px;
 }
 
 .archive ul {
